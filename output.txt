@@ -1,0 +1,26 @@
+1. Borrowing and invalid borrow
+Alice borrowed: Book: Python 101 by A. Rao (ID 1)
+Could not borrow: Python 101 is already borrowed.
+
+2. Borrow limit and returning an item not borrowed
+Could not borrow: Bob has reached the borrowing limit of 1 items.
+Could not return: Planet Earth is not borrowed by Alice.
+
+3. Encapsulation
+Direct access to book.__available raises AttributeError.
+Book available via is_available(): False
+
+4. Polymorphic late fees for 3 days
+Book: Python 101 by A. Rao (ID 1) -> late fee: Rs 6
+Magazine: Science Monthly, issue 42 (ID 2) -> late fee: Rs 3
+DVD: Planet Earth, 110 minutes (ID 3) -> late fee: Rs 15
+
+5. Returning items
+Alice returned Python 101; late fee: Rs 6
+Alice returned Science Monthly; late fee: Rs 3
+Alice returned Planet Earth; late fee: Rs 15
+Alice's borrowed titles: []
+
+Total items created: 3
+
+Process finished with exit code 0
